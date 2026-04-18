@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Profiling - SpringBootBuggy" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <option name="ALTERNATIVE_JRE_PATH" value="C:/java/jdk-17.0.10" />
+    <module name="profiling" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.ycrash.springboot.buggy.app.SpringBootApp" />
+    <option name="VM_PARAMETERS" value="--add-opens java.base/java.lang=ALL-UNNAMED" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
